@@ -36,3 +36,8 @@
   * Enhancements to RequestInterface
 * Forms
 * HTTP File Uploads
+
+## Version 0.5.0
+
+* View Engine
+* Presenter component
