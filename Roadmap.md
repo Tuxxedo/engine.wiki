@@ -43,3 +43,4 @@
 ## Version 0.6.0
 
 * JWT service support
+* SQLite database driver
