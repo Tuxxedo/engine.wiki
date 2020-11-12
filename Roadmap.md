@@ -5,9 +5,6 @@
 * Routing interface
   * HTTP Router
   * CLI Router
-* Application interface
-  * HTTP Application
-  * CLI Application
 * Dispatcher
 
 ## Version 0.2.0
