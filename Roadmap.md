@@ -1,6 +1,5 @@
 ## Version 0.1.0
 
-* PostgreSQL database driver
 * Base Controller
 * Routing interface
   * HTTP Router
