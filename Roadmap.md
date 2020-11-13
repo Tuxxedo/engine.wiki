@@ -1,10 +1,8 @@
 ## Version 0.1.0
 
-* Base Controller
 * Routing interface
   * HTTP Router
   * CLI Router
-* Dispatcher
 
 ## Version 0.2.0
 
