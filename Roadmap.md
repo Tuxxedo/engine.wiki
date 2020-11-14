@@ -1,8 +1,6 @@
 ## Version 0.1.0
 
-* Routing interface
-  * HTTP Router
-  * CLI Router
+???
 
 ## Version 0.2.0
 
@@ -11,6 +9,10 @@
     * Configuration generator
     * Route generator
 * PHP Attributes base code
+* Router
+ * CLI Route
+ * CLI Router
+ * RouterInterface
 * Request Interface
   * HTTP Request
   * CLI Request
