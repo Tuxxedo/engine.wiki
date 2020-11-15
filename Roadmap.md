@@ -1,6 +1,8 @@
 ## Version 0.1.0
 
-* Support route captures for Cli
+* Request Interface
+  * HTTP Request
+  * CLI Request
 
 ## Version 0.2.0
 
@@ -8,10 +10,6 @@
   * Deployment utilities
     * Configuration generator
     * Route generator
-* PHP Attributes base code
-* Request Interface
-  * HTTP Request
-  * CLI Request
 
 ## Version 0.3.0
 
